@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paróquia Cristo Libertador · Teresina</title>
+  <meta name="description" content="Paróquia Cristo Libertador – Renascença II, Teresina (PI). Horários de missas, eventos, calendário, galeria, testemunhos e caixa de sugestões." />
+  <meta name="theme-color" content="#f7f1e6" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- PRELOADER: cruz de luz que se desenha -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <svg viewBox="0 0 100 140" class="preloader__cross">
+      <path d="M50 8 V132 M14 46 H86" />
+    </svg>
+    <p class="preloader__text">Paz e Bem</p>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="glow-cursor" id="glowCursor" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="brand" aria-label="Início">
+        <span class="brand__mark">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" /><path d="M20 7v26M12 15h16" /></svg>
+        </span>
+        <span class="brand__text">Cristo Libertador<small>Paróquia · Teresina</small></span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#sobre">A Paróquia</a>
+        <a href="#missas">Missas</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#calendario">Calendário</a>
+        <a href="#testemunhos">Testemunhos</a>
+        <a href="#sugestoes">Sugestões</a>
+        <a href="#contato" class="btn btn--small magnetic">Visite-nos</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__media">
+      <img src="images/interior.jpg" alt="Interior da igreja Cristo Libertador com o crucifixo radiante sobre o altar" />
+    </div>
+    <div class="hero__veil"></div>
+    <div class="hero__halo"></div>
+    <canvas class="hero__particles" id="particles" aria-hidden="true"></canvas>
+
+    <div class="container hero__content">
+      <p class="eyebrow hero__eyebrow" data-delay="0">Arquidiocese de Teresina · desde 2009</p>
+      <h1 class="hero__title">
+        <span class="split" data-split>Paróquia</span>
+        <span class="split hero__title-accent" data-split>Cristo Libertador</span>
+      </h1>
+      <p class="hero__verse">“Se o Filho vos libertar, sereis verdadeiramente livres.” <cite>João 8, 36</cite></p>
+      <div class="hero__actions">
+        <a href="#missas" class="btn magnetic">Horários de Missa</a>
+        <a href="#vela" class="btn btn--glass magnetic">Acenda uma vela</a>
+      </div>
+    </div>
+
+    <div class="next-mass" id="nextMass">
+      <span class="next-mass__pulse"></span>
+      <div>
+        <small>Próxima Santa Missa</small>
+        <strong id="nextMassLabel">—</strong>
+      </div>
+      <div class="next-mass__count" id="nextMassCount">--:--:--</div>
+    </div>
+
+    <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo"><span></span></a>
+  </section>
+
+  <!-- FAIXA -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Fé</span><i>✦</i><span>Esperança</span><i>✦</i><span>Caridade</span><i>✦</i><span>Paz</span><i>✦</i><span>Acolhimento</span><i>✦</i><span>Comunhão</span><i>✦</i>
+      <span>Fé</span><i>✦</i><span>Esperança</span><i>✦</i><span>Caridade</span><i>✦</i><span>Paz</span><i>✦</i><span>Acolhimento</span><i>✦</i><span>Comunhão</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="container about">
+      <div class="about__visual">
+        <figure class="about__img about__img--a" data-parallax="-0.08">
+          <img src="images/velas.jpg" alt="Fiéis erguendo velas acesas durante celebração" loading="lazy" />
+        </figure>
+        <figure class="about__img about__img--b" data-parallax="0.06">
+          <img src="images/crisma.jpg" alt="Jovens crismandos com túnicas azuis do Cristo Libertador" loading="lazy" />
+        </figure>
+        <div class="about__badge">
+          <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" /></defs>
+            <text><textPath href="#circ">• CRISTO LIBERTADOR • RENASCENÇA II • TERESINA </textPath></text></svg>
+          <span>✝</span>
+        </div>
+      </div>
+      <div class="about__text">
+        <p class="eyebrow reveal">Bem-vindo à nossa casa</p>
+        <h2 class="reveal">Uma comunidade onde a fé <em>respira</em> paz</h2>
+        <p class="reveal">Criada em <strong>4 de novembro de 2009</strong> por Dom Sergio da Rocha, a Paróquia Cristo Libertador nasceu no coração do bairro Renascença II, na Forania Sudeste da Arquidiocese de Teresina. Desde o início é conduzida pelo <strong>Pe. Paulo Fernandes de Castro</strong>, seu primeiro pároco.</p>
+        <p class="reveal">Aqui celebramos a Eucaristia, acolhemos as famílias e caminhamos juntos em nossas comunidades. Em 2019, fomos a paróquia madrinha do <em>Teresina Ressuscita com Cristo</em>, a grande festa de Páscoa da Arquidiocese.</p>
+        <div class="stats">
+          <div class="stat reveal"><strong data-count="2009">0</strong><span>ano de criação</span></div>
+          <div class="stat reveal"><strong data-count="7">0</strong><span>missas por semana</span></div>
+          <div class="stat reveal"><strong data-count="17">0</strong><span>anos de caminhada</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSAS -->
+  <section class="section section--deep" id="missas">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow reveal">Horários</p>
+        <h2 class="reveal">Santa Missa ao longo da semana</h2>
+        <p class="muted reveal">O dia de hoje aparece destacado. Em festas e solenidades os horários podem mudar.</p>
+      </div>
+
+      <div class="week" id="week"><!-- via script --></div>
+
+      <div class="services">
+        <article class="service reveal">
+          <div class="service__icon">🕊️</div>
+          <h3>Confissões</h3>
+          <p>Procure o padre antes das missas ou agende pela secretaria.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service__icon">💧</div>
+          <h3>Batismo</h3>
+          <p>Inscrição na secretaria, com preparação para pais e padrinhos.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service__icon">💍</div>
+          <h3>Matrimônio</h3>
+          <p>Procure a secretaria com pelo menos 6 meses de antecedência.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service__icon">📖</div>
+          <h3>Secretaria</h3>
+          <p>Ter. a sex. · 14h às 18h<br />Sábado · 8h às 12h</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTOS -->
+  <section class="section" id="eventos">
+    <div class="container">
+      <div class="section__head section__head--split">
+        <div>
+          <p class="eyebrow reveal">Advento e Natal</p>
+          <h2 class="reveal">Próximos eventos</h2>
+        </div>
+        <p class="muted reveal">Preparemos o coração: “Eis que a Virgem conceberá e dará à luz um filho, e o chamarão Emanuel.”</p>
+      </div>
+      <div class="events" id="eventsList"></div>
+    </div>
+  </section>
+
+  <!-- GALERIA (rolagem horizontal) -->
+  <section class="gallery" id="galeria">
+    <div class="gallery__sticky">
+      <div class="gallery__intro">
+        <p class="eyebrow">Memórias</p>
+        <h2>Nossa gente,<br /><em>nossa história</em></h2>
+        <p class="muted">Role para caminhar pela galeria →</p>
+      </div>
+      <div class="gallery__track" id="galleryTrack">
+        <figure class="g-item g-item--tall"><img src="images/interior.jpg" alt="Altar da igreja decorado com flores" loading="lazy" /><figcaption>Nossa igreja matriz</figcaption></figure>
+        <figure class="g-item"><img src="images/primeira-eucaristia.jpg" alt="Crianças da Primeira Eucaristia com o pároco" loading="lazy" /><figcaption>Primeira Eucaristia</figcaption></figure>
+        <figure class="g-item g-item--tall"><img src="images/velas.jpg" alt="Velas acesas erguidas pelos fiéis" loading="lazy" /><figcaption>A luz de Cristo</figcaption></figure>
+        <figure class="g-item"><img src="images/crisma.jpg" alt="Crismandos em celebração" loading="lazy" /><figcaption>Crisma</figcaption></figure>
+        <figure class="g-item g-item--tall"><img src="images/comunidade-2.jpg" alt="Fachada de uma das igrejas da paróquia ao entardecer" loading="lazy" /><figcaption>Nossas comunidades</figcaption></figure>
+        <figure class="g-item"><img src="images/celebracao.jpg" alt="Igreja cheia durante celebração" loading="lazy" /><figcaption>Povo de Deus reunido</figcaption></figure>
+        <figure class="g-item g-item--tall"><img src="images/comunidade-4.jpg" alt="Capela azul com faixa da Paróquia Cristo Libertador" loading="lazy" /><figcaption>Jesus é o Senhor da Missão</figcaption></figure>
+        <figure class="g-item"><img src="images/comunidade-3.jpg" alt="Capela da paróquia com rampa de acesso" loading="lazy" /><figcaption>Igreja em saída</figcaption></figure>
+        <figure class="g-item g-item--tall"><img src="images/comunidade-1.jpg" alt="Igreja de fachada amarela com arco" loading="lazy" /><figcaption>Casa de oração</figcaption></figure>
+        <a class="g-item g-item--cta" href="https://www.instagram.com/paroquiacristolibertadorr2/" target="_blank" rel="noopener">
+          <span>Veja mais no<br /><strong>@paroquiacristolibertadorr2</strong></span>
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALENDÁRIO -->
+  <section class="section section--soft" id="calendario">
+    <div class="container cal-layout">
+      <div class="cal-side">
+        <p class="eyebrow reveal">Agenda paroquial</p>
+        <h2 class="reveal">Calendário</h2>
+        <p class="muted reveal">Toque em um dia marcado para ver a programação.</p>
+        <div class="calendar__detail reveal" id="calDetail"><p class="muted">Selecione uma data destacada.</p></div>
+      </div>
+      <div class="calendar reveal">
+        <div class="calendar__header">
+          <button class="calendar__nav" id="calPrev" aria-label="Mês anterior">‹</button>
+          <h3 id="calTitle">—</h3>
+          <button class="calendar__nav" id="calNext" aria-label="Próximo mês">›</button>
+        </div>
+        <div class="calendar__weekdays"><span>D</span><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span></div>
+        <div class="calendar__grid" id="calGrid"></div>
+        <div class="calendar__legend">
+          <span><i class="dot dot--solenidade"></i>Solenidade</span>
+          <span><i class="dot dot--evento"></i>Evento</span>
+          <span><i class="dot dot--today"></i>Hoje</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VELA VIRTUAL -->
+  <section class="section candle-section" id="vela">
+    <div class="container candle-wrap">
+      <div class="candle-stage" id="candleStage">
+        <div class="candle" id="candle">
+          <div class="candle__flame"><span></span></div>
+          <div class="candle__wick"></div>
+          <div class="candle__body"></div>
+          <div class="candle__glow"></div>
+        </div>
+      </div>
+      <div class="candle-text">
+        <p class="eyebrow reveal">Um momento de oração</p>
+        <h2 class="reveal">Acenda uma vela</h2>
+        <p class="muted reveal">Pare um instante. Respire. Coloque nas mãos de Deus a sua intenção.</p>
+        <form class="candle-form reveal" id="candleForm">
+          <input type="text" id="candleIntention" maxlength="80" placeholder="Por quem você reza hoje? (opcional)" />
+          <button type="submit" class="btn magnetic" id="candleBtn">Acender 🕯️</button>
+        </form>
+        <p class="candle-prayer" id="candlePrayer" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORIENTAÇÕES -->
+  <section class="section" id="orientacoes">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow reveal">Para viver bem a celebração</p>
+        <h2 class="reveal">Orientações para sua visita</h2>
+        <p class="muted reveal">Passe o mouse ou toque nos cartões.</p>
+      </div>
+      <div class="flips">
+        <div class="flip reveal" tabindex="0"><div class="flip__inner">
+          <div class="flip__front"><span>01</span><h3>Chegue cedo</h3></div>
+          <div class="flip__back"><p>Alguns minutos antes ajudam a recolher-se em oração e preparar o coração para a Missa.</p></div>
+        </div></div>
+        <div class="flip reveal" tabindex="0"><div class="flip__inner">
+          <div class="flip__front"><span>02</span><h3>Silêncio</h3></div>
+          <div class="flip__back"><p>A igreja é casa de oração. Converse do lado de fora e respeite quem reza diante do Santíssimo.</p></div>
+        </div></div>
+        <div class="flip reveal" tabindex="0"><div class="flip__inner">
+          <div class="flip__front"><span>03</span><h3>Celular</h3></div>
+          <div class="flip__back"><p>Deixe no silencioso. Fotos apenas quando autorizadas e sem flash.</p></div>
+        </div></div>
+        <div class="flip reveal" tabindex="0"><div class="flip__inner">
+          <div class="flip__front"><span>04</span><h3>Vestimenta</h3></div>
+          <div class="flip__back"><p>Roupas discretas e respeitosas, próprias para o encontro com o Senhor.</p></div>
+        </div></div>
+        <div class="flip reveal" tabindex="0"><div class="flip__inner">
+          <div class="flip__front"><span>05</span><h3>Jejum eucarístico</h3></div>
+          <div class="flip__back"><p>Para comungar, uma hora de jejum (exceto água e remédios) e estar em estado de graça.</p></div>
+        </div></div>
+        <div class="flip reveal" tabindex="0"><div class="flip__inner">
+          <div class="flip__front"><span>06</span><h3>Acolha</h3></div>
+          <div class="flip__back"><p>Cante, responda e receba bem quem chega pela primeira vez. A comunidade somos nós.</p></div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTEMUNHOS -->
+  <section class="section section--sky" id="testemunhos">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow reveal">Vidas transformadas</p>
+        <h2 class="reveal">Testemunhos</h2>
+      </div>
+      <!-- EXEMPLOS: substitua pelos testemunhos reais dos paroquianos -->
+      <div class="testimonials reveal" id="testimonials">
+        <blockquote class="testimonial">
+          <p>“Cheguei à paróquia num momento muito difícil. Fui acolhida com carinho e reencontrei a paz na Eucaristia.”</p>
+          <footer><span class="avatar">M</span><div><strong>Maria</strong><small>Paroquiana</small></div></footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>“Servir na pastoral transformou a nossa família. Aqui aprendemos que a fé se vive em comunidade.”</p>
+          <footer><span class="avatar">J</span><div><strong>José e Ana</strong><small>Pastoral Familiar</small></div></footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>“Fiz minha Crisma aqui. Hoje sirvo como catequista e vejo outros jovens encontrando Jesus.”</p>
+          <footer><span class="avatar">P</span><div><strong>Pedro</strong><small>Catequista</small></div></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUGESTÕES -->
+  <section class="section" id="sugestoes">
+    <div class="container suggest">
+      <div class="suggest__intro">
+        <p class="eyebrow reveal">Sua voz importa</p>
+        <h2 class="reveal">Caixa de sugestões</h2>
+        <p class="muted reveal">A paróquia é feita por todos nós. Tem uma ideia para as celebrações, as pastorais, os eventos ou a estrutura da igreja? Conte para a gente: toda sugestão é lida com carinho pela coordenação paroquial.</p>
+        <ul class="suggest__list reveal">
+          <li>Você pode enviar de forma anônima</li>
+          <li>Sugestões, elogios ou pedidos</li>
+          <li>Leitura pelo Conselho Pastoral</li>
+        </ul>
+      </div>
+
+      <form class="suggest__form reveal" id="suggestForm" novalidate>
+        <fieldset class="chips">
+          <legend>Sobre o que é a sua sugestão?</legend>
+          <label><input type="radio" name="categoria" value="Liturgia e Missas" checked /><span>Liturgia e Missas</span></label>
+          <label><input type="radio" name="categoria" value="Pastorais e Grupos" /><span>Pastorais</span></label>
+          <label><input type="radio" name="categoria" value="Eventos e Festas" /><span>Eventos</span></label>
+          <label><input type="radio" name="categoria" value="Estrutura da Igreja" /><span>Estrutura</span></label>
+          <label><input type="radio" name="categoria" value="Comunicação" /><span>Comunicação</span></label>
+          <label><input type="radio" name="categoria" value="Outro" /><span>Outro</span></label>
+        </fieldset>
+
+        <div class="field">
+          <textarea id="sMsg" name="mensagem" rows="5" maxlength="1000" placeholder=" " required></textarea>
+          <label for="sMsg">Escreva sua sugestão *</label>
+          <span class="field__count" id="sCount">0/1000</span>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" id="sAnon" />
+          <span class="switch__ui"></span>
+          Enviar de forma anônima
+        </label>
+
+        <div class="field-row" id="sIdentity">
+          <div class="field">
+            <input id="sName" name="nome" type="text" maxlength="80" placeholder=" " />
+            <label for="sName">Seu nome</label>
+          </div>
+          <div class="field">
+            <input id="sContact" name="contato" type="text" maxlength="100" placeholder=" " />
+            <label for="sContact">WhatsApp ou e-mail (opcional)</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn--block magnetic" id="sSubmit">
+          <span>Enviar sugestão</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>
+        </button>
+        <p class="suggest__status" id="sStatus" role="status" aria-live="polite"></p>
+
+        <div class="suggest__done" id="sDone">
+          <svg class="dove-fly" viewBox="0 0 120 80" aria-hidden="true"><path d="M8 46c14-2 26 2 36 10 4-12 14-26 30-34-4 10-4 18 0 24 10-4 22-4 38 2-14 4-24 10-32 18-10 10-26 12-40 6-12-4-22-14-32-26z"/></svg>
+          <h3>Obrigado!</h3>
+          <p>Sua sugestão foi enviada. Que Deus abençoe sua generosidade.</p>
+          <button type="button" class="btn btn--ghost" id="sAgain">Enviar outra</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section section--soft" id="contato">
+    <div class="container contact">
+      <div class="contact__info">
+        <p class="eyebrow reveal">Venha nos visitar</p>
+        <h2 class="reveal">As portas estão abertas</h2>
+        <ul class="contact__list">
+          <li class="reveal">
+            <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            <span>Rua 17, Renascença II<br />Teresina – PI · CEP 64083-010</span>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+            <a href="tel:+558632346968">(86) 3234-6968</a>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5zm0 2A2.5 2.5 0 1 1 9.5 12 2.5 2.5 0 0 1 12 9.5zM17.5 5.5a1 1 0 1 0 1 1 1 1 0 0 0-1-1z"/></svg>
+            <a href="https://www.instagram.com/paroquiacristolibertadorr2/" target="_blank" rel="noopener">@paroquiacristolibertadorr2</a>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1 .5-2 2-2h1.5V2.1S16.1 2 14.8 2C12 2 10 3.7 10 6.8v2.7H7v4h3V22h4z"/></svg>
+            <a href="https://www.facebook.com/paroquiacristolibertador/" target="_blank" rel="noopener">/paroquiacristolibertador</a>
+          </li>
+        </ul>
+        <a class="btn magnetic reveal" href="https://www.google.com/maps/search/?api=1&query=Par%C3%B3quia+Cristo+Libertador+Renascen%C3%A7a+Teresina" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+      <div class="contact__map reveal">
+        <iframe title="Mapa da Paróquia Cristo Libertador"
+          src="https://www.google.com/maps?q=Par%C3%B3quia+Cristo+Libertador+Renascen%C3%A7a+Teresina+PI&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__brand">Paróquia Cristo Libertador</p>
+        <p class="muted">Forania Sudeste · Arquidiocese de Teresina</p>
+      </div>
+      <p class="footer__verse">“Vinde a mim, todos vós que estais cansados, e eu vos darei descanso.” <span>Mt 11, 28</span></p>
+      <p class="muted small">© <span id="year"></span> · Feito com fé</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox da galeria -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="lightbox__close" id="lbClose" aria-label="Fechar">×</button>
+    <img id="lbImg" alt="" />
+    <p id="lbCap"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
